@@ -1,0 +1,26 @@
+BUILDERMENTCLONE (root)
+|- .vscode
+|- Assets
+|   |- Materials
+|   |- Prefabs
+|   |- Scenes
+|   |- Scripts
+|   |   |- Build
+|   |   |   |- BuildingPlacer.cs
+|   |   |   |- BuildMenuUI.cs
+|   |   |   |- BuildTool.cs
+|   |   |   |- DeleteTool.cs 
+|   |   |   |- TileSelector.cs
+|   |   |   |- toolManager.cs
+|   |   |- Buildings
+|   |   |   |- Building.cs
+|   |   |   |- conveyor.cs
+|   |   |   |- ConveyorVisual.cs
+|   |   |   |- Miner.cs
+|   |   |- Camera
+|   |   |- Core
+|   |   |   |- FactoryTick.cs
+|   |   |   |- GridManager.cs
+|   |   |   |- Tile.cs
+|   |   |- Items
+|   |   |   |- ItemEntity.cs
